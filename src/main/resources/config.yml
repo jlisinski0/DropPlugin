@@ -8,7 +8,7 @@ drops:
   REDSTONE:
     chance: 3.0
     enabled: true
-  LAPIS:
+  LAPIS_LAZULI:
     chance: 5.0
     enabled: true
   GOLD_ORE:
@@ -19,4 +19,7 @@ drops:
     enabled: true
   EMERALD:
     chance: 1.0
+    enabled: true
+  COBBLESTONE:
+    chance: 100.0
     enabled: true
