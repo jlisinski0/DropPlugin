@@ -1,0 +1,6 @@
+name: DropPlugin
+version: '${version}'
+
+main: com.fovmc.dropPlugin.DropPlugin
+api-version: '26.3'
+load: POSTWORLD
