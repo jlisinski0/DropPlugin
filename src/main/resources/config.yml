@@ -1,0 +1,22 @@
+drops:
+  COAL:
+    chance: 2.0
+    enabled: true
+  IRON_ORE:
+    chance: 1.8
+    enabled: true
+  REDSTONE:
+    chance: 3.0
+    enabled: true
+  LAPIS:
+    chance: 5.0
+    enabled: true
+  GOLD_ORE:
+    chance: 2.5
+    enabled: true
+  DIAMOND:
+    chance: 1.5
+    enabled: true
+  EMERALD:
+    chance: 1.0
+    enabled: true
