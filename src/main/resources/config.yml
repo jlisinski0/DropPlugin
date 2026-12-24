@@ -1,25 +1,30 @@
 drops:
   COAL:
-    chance: 2.0
-    enabled: true
-  IRON_ORE:
-    chance: 1.8
-    enabled: true
-  REDSTONE:
-    chance: 3.0
-    enabled: true
-  LAPIS_LAZULI:
-    chance: 5.0
-    enabled: true
-  GOLD_ORE:
-    chance: 2.5
-    enabled: true
-  DIAMOND:
     chance: 1.5
     enabled: true
-  EMERALD:
+  IRON_ORE:
+    chance: 1.2
+    enabled: true
+  REDSTONE:
+    chance: 1.8
+    enabled: true
+  LAPIS_LAZULI:
+    chance: 2.2
+    enabled: true
+  GOLD_ORE:
+    chance: 2.0
+    enabled: true
+  DIAMOND:
     chance: 1.0
+    enabled: true
+  EMERALD:
+    chance: 0.8
     enabled: true
   COBBLESTONE:
     chance: 100.0
     enabled: true
+
+exp:
+  chance: 60.0
+  min: 1
+  max: 3

@@ -7,6 +7,7 @@ import net.kyori.adventure.text.JoinConfiguration;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.GameMode;
 import org.bukkit.Material;
+import org.bukkit.Sound;
 import org.bukkit.block.Block;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.entity.Player;
@@ -32,6 +33,7 @@ public class BlockBreakingListener implements Listener {
     public void onBreakBlock(BlockBreakEvent e) {
         Player player = e.getPlayer();
         Block block = e.getBlock();
+        double expChance = plugin.getConfig().getDouble("exp.chance");
 
         if (player.getGameMode() == GameMode.CREATIVE) return;
         if (block.getType() != Material.STONE) return;
@@ -61,6 +63,16 @@ public class BlockBreakingListener implements Listener {
                 give(player, block, new ItemStack(drop.material(), quantity));
                 myDrop.add(Component.text(DropGui.name(drop.material()), NamedTextColor.LIGHT_PURPLE));
             }
+        }
+
+
+        if (ThreadLocalRandom.current().nextDouble(100) < expChance) {
+            int min = plugin.getConfig().getInt("exp.min");
+            int max = plugin.getConfig().getInt("exp.max");
+            int exp = ThreadLocalRandom.current().nextInt(min, max + 1);
+
+            player.giveExp(exp, true);
+            player.playSound(player.getLocation(), Sound.ENTITY_EXPERIENCE_ORB_PICKUP, 0.3f, 1.0f);
         }
 
         if (!myDrop.isEmpty()) {
